@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 建模与交付 V2"
+  short_description: "按版本和参考精修角色与道具，复用本机经验，核查局部改动、贴图与绑定"
+  default_prompt: "用 $blender-local-pipeline 核对指定工程和本机环境，保留原件，按要求制作并验证改动范围。"
